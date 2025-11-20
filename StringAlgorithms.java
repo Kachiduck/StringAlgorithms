@@ -5,9 +5,17 @@ public class StringAlgorithms {
      * Write a method that takes a String 'word' and returns
      * a String where each character is placed on its own line.
      */
+     
     public static String printCharacters(String word) {
         // TODO: Implement this method
-        return "";
+        String returnWord = "";
+        for (int i = 1; i >= word.length(); i++) {
+         returnWord += (word.substring(i, i+1)) + "\n";
+        }
+         
+         
+        
+        return returnWord;
     }
 
 
@@ -16,9 +24,16 @@ public class StringAlgorithms {
      * Write a method that takes a String 'word' and returns
      * a new String with the characters reversed.
      */
-    public static String reverseWord(String word) {
+    public static String reverseWord(String word2) {
         // TODO: Implement this method
-        return "";
+        int b2 = word2.length()-1;
+        String returnWord2 = "";
+        for (int i2 = word2.length(); i2 >= 0; i2--) {
+         returnWord2 += (word2.substring(b2, i2)) + "\n";
+         b2--;
+        }
+
+        return returnWord2;
     }
 
 
@@ -67,6 +82,7 @@ public class StringAlgorithms {
         System.out.println("Testing printCharacters:");
         // Example:
         // System.out.println(printCharacters("hello"));
+        System.out.println(printCharacters("helloo"));
 
         System.out.println("\nTesting reverseWord:");
         // Example:
