@@ -9,7 +9,7 @@ public class StringAlgorithms {
     public static String printCharacters(String word) {
         // TODO: Implement this method
         String returnWord = "";
-        for (int i = 1; i >= word.length(); i++) {
+        for (int i = 0; i <= word.length()-1; i++) {
          returnWord += (word.substring(i, i+1)) + "\n";
         }
          
@@ -26,11 +26,10 @@ public class StringAlgorithms {
      */
     public static String reverseWord(String word2) {
         // TODO: Implement this method
-        int b2 = word2.length()-1;
         String returnWord2 = "";
-        for (int i2 = word2.length(); i2 >= 0; i2--) {
-         returnWord2 += (word2.substring(b2, i2)) + "\n";
-         b2--;
+        for (int i2 = word2.length(); i2 >= 1; i2--) {
+         returnWord2 += (word2.substring(i2-1, i2));
+         
         }
 
         return returnWord2;
@@ -53,10 +52,22 @@ public class StringAlgorithms {
      * Write a method that takes a String 'word' and returns true
      * if the word is a palindrome (ignoring case), false otherwise.
      */
-    public static boolean detectPalindrome(String word) {
+    public static boolean detectPalindrome(String word3) {
         // TODO: Implement this method
-        return false;
-    }
+        String returnWord3= "";
+        for (int i3 = word3.length(); i3 >= 1; i3--) {
+         returnWord3 += (word3.substring(i3-1, i3));
+       }
+       boolean answer = true;
+       if (word3.equals(returnWord3)) {
+         answer = true;
+       }
+       else {
+            answer = false;
+       }
+       return answer;
+                  
+    } 
 
 
     /**
@@ -87,6 +98,8 @@ public class StringAlgorithms {
         System.out.println("\nTesting reverseWord:");
         // Example:
         // System.out.println(reverseWord("hello"));
+        System.out.println(reverseWord("hello"));
+
 
         System.out.println("\nTesting capitalizeString:");
         // Example:
@@ -95,6 +108,7 @@ public class StringAlgorithms {
         System.out.println("\nTesting detectPalindrome:");
         // Example:
         // System.out.println(detectPalindrome("racecar"));
+         System.out.println(detectPalindrome("racecar"));
 
         System.out.println("\nTesting firstUniqueChar:");
         // Example:
