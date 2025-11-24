@@ -59,7 +59,7 @@ public class StringAlgorithms {
          returnWord3 += (word3.substring(i3-1, i3));
        }
        boolean answer = true;
-       if (word3.equals(returnWord3)) {
+       if (word3.equalsIgnoreCase(returnWord3)) {
          answer = true;
        }
        else {
@@ -108,7 +108,7 @@ public class StringAlgorithms {
         System.out.println("\nTesting detectPalindrome:");
         // Example:
         // System.out.println(detectPalindrome("racecar"));
-         System.out.println(detectPalindrome("racecar"));
+         System.out.println(detectPalindrome("Racecar"));
 
         System.out.println("\nTesting firstUniqueChar:");
         // Example:
